@@ -9,8 +9,7 @@ https://youtu.be/K9SuvLSPzFo
 ## Pacman Agent System Analysis
 
 ### Techniques Introduction
-During the development of the Pacman Agent System, we have tried two different methods: Monte-Carlo Tree Search(MCTS) and Expectimax. MCTS is an online analysis algorithm. It can help Pacman to make better decisions based on heuristic search results. Expectimax search would choose actions that can maximize the average score of the game. Since the uncertainty of opponents' movement and the changeable layout of the game map, these two algorithms were chosen. Because they can dynamically learn after each step of Pacman agents. However, we finally decided to adopt MCTS in the final contest because of the stable performance of MCTS. **The tag of the Expectimax is "[second-technique-expectimax](https://gitlab.eng.unimelb.edu.au/huiyuanz/comp90054-pacman/tags/second-technique-expectimax)". It is in myTeam.py**
-
+During the development of the Pacman Agent System, we have tried two different methods: Monte-Carlo Tree Search(MCTS) and Expectimax. MCTS is an online analysis algorithm. It can help Pacman to make better decisions based on heuristic search results. Expectimax search would choose actions that can maximize the average score of the game. Since the uncertainty of opponents' movement and the changeable layout of the game map, these two algorithms were chosen. Because they can dynamically learn after each step of Pacman agents. However, we finally decided to adopt MCTS in the final contest because of the stable performance of MCTS. 
 #### MCTS
 ##### Design Decision
 ###### Predefined Tree Depth
